@@ -1,8 +1,9 @@
-# QUẢN LÝ KHO PRO – Thời trang v5
+# QUẢN LÝ KHO PRO – Thời trang v5.1
 
 Ứng dụng web offline-first cho cửa hàng quần áo, giày dép, đồ thu đông và phụ kiện.
 
 ## Cập nhật GitHub / Railway
+- Bản v5.1 sửa menu “Thêm” và nâng cache Service Worker lên v6; khi deploy, trình duyệt sẽ ưu tiên tải bản mới từ máy chủ, chỉ dùng cache khi offline.
 1. Sao lưu JSON từ bản đang chạy trước khi thay thế.
 2. Giải nén ZIP và tải toàn bộ nội dung bên trong lên thư mục gốc repository (không tải thư mục cha).
 3. Commit lên nhánh `main`, Railway sẽ tự deploy nếu Auto Deploy đang bật.
