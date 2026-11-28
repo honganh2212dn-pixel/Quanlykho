@@ -13,6 +13,11 @@
 ## Chạy thử
 Mở `index.html` trong trình duyệt hoặc triển khai thư mục này trên HTTPS để cài PWA từ trình duyệt Android (Thêm vào màn hình chính).
 
+## Bản giao diện cập nhật
+- Tinh chỉnh lại hệ thống thẻ, khoảng cách, nút bấm, biểu mẫu và thanh điều hướng cho màn hình Android.
+- Đồng bộ cách tính lợi nhuận ròng: doanh thu trừ giá vốn, chi phí trực tiếp và chi phí chung.
+- Đã tăng phiên bản cache PWA để trình duyệt tải giao diện mới sau khi triển khai.
+
 ## Lưu ý quan trọng
 - Đây là bản PWA/web app, **chưa phải APK Android đã biên dịch**.
 - Bản hiện tại có giao diện sáng xanh ngọc/trắng theo hướng thiết kế tham chiếu số 2, nhưng không phải bản sao pixel-perfect của ảnh mockup.
