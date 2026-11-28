@@ -1,18 +1,17 @@
-# QUẢN LÝ KHO PRO – giao diện v3
+# QUẢN LÝ KHO PRO v4 – GitHub / Railway
 
-Ứng dụng web offline-first, tối ưu Android, lưu dữ liệu trong localStorage với khóa `kho-pro-v1` để đọc dữ liệu từ bản trước.
+## Cập nhật
+1. Giải nén ZIP này.
+2. Tải **toàn bộ nội dung bên trong** thư mục ZIP lên thư mục gốc repository GitHub đang kết nối Railway (không tải nguyên thư mục con).
+3. Ghi đè `index.html`, `sw.js`, `manifest.webmanifest`, `icon.svg` nếu được hỏi.
+4. Commit vào nhánh `main`; Railway sẽ tự triển khai khi Auto Deploy đang bật.
 
-## Cập nhật lên GitHub
-1. Sao lưu dữ liệu trong ứng dụng cũ trước khi cập nhật.
-2. Mở repository GitHub đang liên kết Railway.
-3. Tải lên và ghi đè các tệp trong thư mục này ở đúng thư mục gốc đang được Railway triển khai: `index.html`, `manifest.webmanifest`, `sw.js`, `icon.svg`.
-4. Commit vào nhánh `main`; Railway sẽ tự triển khai.
-5. Sau khi deploy, mở web và tải lại. Nếu trình duyệt giữ bản cũ, đóng tab và mở lại hoặc xóa dữ liệu trang web/cache của website.
+## Thiết kế
+- Giao diện xanh đậm/xanh lá/vàng theo ảnh tham chiếu.
+- Trang chủ có minh họa cửa hàng, thẻ KPI nhiều màu và biểu đồ.
+- Danh sách sản phẩm dạng thẻ có hình minh họa biểu tượng.
+- Thanh điều hướng 5 mục chính; nút Thêm mở 6 chức năng còn lại.
+- Đủ 10 màn hình: Trang chủ, Sản phẩm, Nhập hàng, Xuất hàng, Chi phí, Tính giá bán, Báo cáo, Nhà cung cấp, Khách hàng, Cài đặt.
 
-## Lưu ý dữ liệu
-- Khóa lưu trữ giữ nguyên `kho-pro-v1`; không đổi domain hoặc xóa dữ liệu trình duyệt nếu muốn giữ dữ liệu cũ.
-- Nên sao lưu JSON trước khi cập nhật.
-- Nhà cung cấp mới được lưu thêm trong thuộc tính `suppliers`; dữ liệu cũ không có thuộc tính này vẫn được hỗ trợ.
-
-## Các màn hình
-Tổng quan, Sản phẩm, Nhập hàng, Xuất hàng, Chi phí, Tính giá bán, Báo cáo, Nhà cung cấp, Cài đặt (10 màn hình chức năng). 
+## Dữ liệu
+Ứng dụng tiếp tục sử dụng localStorage key `kho-pro-v1`. Dữ liệu nằm trên từng trình duyệt/thiết bị. Nên xuất sao lưu JSON trước khi cập nhật.
